@@ -1,0 +1,3 @@
+# Implementation of CI/CD in Azure for Spring Cloud Microservices: Monorepo + App Service
+
+When deploying a microservices-based REST API to a production environment, there are multiple deployment options on Azure. The most natural choices include Azure Kubernetes Service (AKS) or Azure Container Apps, as they offer advanced orchestration and scalability capabilities. However, for this initial deployment, I'm using Azure App Service independently for each microservice. This decision is primarily due to two reasons: current subscription restrictions, which limit access to managed services like AKS, and the goal of fully validating the functionality of the Spring Boot microservices in a real cloud environment.
